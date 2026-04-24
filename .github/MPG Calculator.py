@@ -1,5 +1,5 @@
 #Author: Sam Gaines
-#Date: 4/23/2026
+#Date: 4/24/2026
 #Title: MPG Calculator
 
 import tkinter as tk
